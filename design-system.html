@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Design System · ENERGCAP Soluções Elétricas</title>
+<link rel="stylesheet" href="css/tokens.css?v=7"><link rel="stylesheet" href="css/site.css?v=7"><link rel="stylesheet" href="css/energcap.css?v=7">
+<style>
+body{background:var(--k);color:#e9eaec}.ds{padding:60px 0}.ds h2{font-size:40px;text-transform:uppercase;margin:56px 0 18px;color:#fff}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.sw div{border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+.sw i{display:block;height:90px}.sw p{padding:10px 12px;font-size:13px;background:var(--k2)}.sw b{display:block;color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.box{padding:24px;border-radius:18px;background:var(--k2);border:1px solid rgba(255,255,255,.07)}
+.sp{display:flex;align-items:flex-end;gap:10px}.sp i{display:block;background:var(--br);width:40px}
+.rv{opacity:1;transform:none}
+</style></head><body>
+<div class="wrap ds">
+<span class="eyebrow">Design system · v1 provisória · 2026-12-12</span>
+<h1 style="font-size:clamp(48px,7vw,96px);text-transform:uppercase;margin-top:12px">ENERGCAP <mark style="background:var(--metal);color:#160f00;padding:0 .15em;border-radius:.1em">Soluções Elétricas</mark></h1>
+<p class="lead">Paleta tirada do logo e do cartão de visita (fundo preto, "E" âmbar em cima e cinza-aço embaixo, nome em branco). Régua de espaço, botões e placa metálica na mesma família dos sites de referência (Sapem, ACB Usinagem, CapClima, Capitão Coleta, Gambetta). Arquivo de tokens: <code>css/tokens.css</code>.</p>
+
+<h2>Marca</h2>
+<div class="row"><div class="box" style="display:flex;align-items:center;gap:16px"><img src="assets/logo-mark.svg" width="110" alt=""><div style="color:#fff;font-family:var(--hd);text-transform:uppercase;line-height:1"><b style="font-size:44px;font-weight:900">ENERGCAP</b><br><small style="font-size:18px;color:var(--br);letter-spacing:.08em">Soluções Elétricas</small></div></div></div>
+
+<h2>Cores</h2>
+<div class="sw">
+<div><i style="background:#0B0B0D"></i><p><b>Preto Quadro</b>#0B0B0D · fundo</p></div>
+<div><i style="background:#141518"></i><p><b>Grafite</b>#141518 · cards</p></div>
+<div><i style="background:#1C1E22"></i><p><b>Grafite 2</b>#1C1E22</p></div>
+<div><i style="background:#A86F00"></i><p><b>Âmbar Fundo</b>#A86F00 · sombras</p></div>
+<div><i style="background:#FFB81C"></i><p><b>Âmbar Energia</b>#FFB81C · marca</p></div>
+<div><i style="background:#FFD84A"></i><p><b>Volt</b>#FFD84A · luz acesa</p></div>
+<div><i style="background:var(--metal)"></i><p><b>Metal âmbar</b>degradê da marca</p></div>
+<div><i style="background:#B4BAC2"></i><p><b>Aço</b>#B4BAC2 · metade de baixo do "E"</p></div>
+<div><i style="background:#7FD8FF"></i><p><b>Arco Elétrico</b>#7FD8FF · faíscas e ar frio</p></div>
+<div><i style="background:#F1F2F4"></i><p><b>Papel</b>#F1F2F4 · seções claras</p></div>
+<div><i style="background:#1FAE57"></i><p><b>WhatsApp</b>#1FAE57 · só WhatsApp</p></div>
+</div>
+
+<h2>Tipografia</h2>
+<div class="box"><p style="font-family:var(--hd);font-weight:900;font-size:64px;text-transform:uppercase;line-height:1">Barlow Condensed 900</p>
+<p style="font-family:var(--bd);font-size:20px;margin-top:10px">Barlow 400/600 · texto corrido, legível em qualquer tela.</p>
+<p class="mono" style="color:var(--volt);margin-top:10px">JetBrains Mono · 220 V · 8 circuitos · 12.000 BTUs · 3,2 kW</p></div>
+
+<h2>Espaçamento</h2>
+<div class="box"><div class="sp"><i style="height:8px"></i><i style="height:12px"></i><i style="height:16px"></i><i style="height:24px"></i><i style="height:32px"></i><i style="height:48px"></i><i style="height:64px"></i><i style="height:112px"></i></div>
+<p class="mono" style="margin-top:12px;font-size:13px;color:var(--steel)">8 · 12 · 16 · 24 · 32 · 48 · 64 · 112 (--sec) | lateral --pad clamp(18px,4vw,48px) | largura 1240px | raios 10/16/24</p></div>
+
+<h2>Botões e chips</h2>
+<div class="row box"><a class="btn">Primário âmbar</a><a class="btn wa">WhatsApp</a><a class="btn ghost">Contorno</a><a class="btn line-w sm">Linha âmbar</a><span class="pill"><b></b>Pílula de contexto</span></div>
+<div class="row box" style="margin-top:12px"><ul class="spec"><li>220 V</li><li>Padrão Copel</li><li>24.000 BTUs</li></ul><span class="eyebrow">Etiqueta de seção</span></div>
+
+<h2>Placa metálica</h2>
+<div class="plate"><i class="screw s1"></i><i class="screw s2"></i><i class="screw s3"></i><i class="screw s4"></i><div class="it"><b>3 dias</b><span>reforma entregue</span></div><div class="it"><b>PR·MT·SP</b><span>obras atendidas</span></div><div class="it"><b>Copel</b><span>padrão de entrada</span></div></div>
+
+<h2>Movimento</h2>
+<div class="box"><ul style="margin:0;padding-left:18px;color:#c9cdd2;line-height:1.9">
+<li><b>"E" 3D</b> (Three.js): o símbolo do logo em relevo, âmbar e aço, com anel de cobre e partículas de energia orbitando; gira com o scroll e segue o mouse.</li>
+<li><b>Simulação do quadro</b> (canvas): conforme a página desce, os 8 disjuntores ligam um a um, a corrente corre nos fios e a casa acende cômodo por cômodo; o ar-condicionado sopra ar frio. Painel com tensão, circuitos, carga e % da obra.</li>
+<li><b>Arcos elétricos</b> no topo, <b>trilhas de circuito</b> animadas, <b>foto de obra em parallax</b> no fundo, <b>calculadora de BTUs</b> com o aparelho soprando.</li>
+<li><b>Carrossel 3D</b> de destaques e <b>esteira de vídeos</b> que tocam sem som; o clique abre em tela cheia sem sair do site.</li>
+<li><b>Revelação</b> ao rolar (0,8 s, curva .2,.8,.2,1). Tudo desliga com "reduzir movimento".</li></ul></div>
+</div></body></html>

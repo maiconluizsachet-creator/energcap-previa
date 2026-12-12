@@ -1,0 +1,29 @@
+/* ENERGCAP Soluções Elétricas · design tokens
+   Paleta tirada do logo e do cartão de visita (preto, âmbar-energia e branco; o "E" do logo é âmbar em cima e cinza-aço embaixo).
+   Régua de espaçamento herdada dos sites de referência (Sapem / ACB / CapClima / Gambetta).
+   Regras: D:/Agency-Machine/02-Projetos/Energcap/Marca/Identidade.md */
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap');
+
+:root{
+  /* tipografia: condensada pesada como o cartão de visita */
+  --bd:'Barlow',system-ui,Arial,sans-serif;
+  --hd:'Barlow Condensed','Arial Narrow',Arial,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
+  /* âmbar-energia (marca). As variáveis --br* mantêm o nome do motor base */
+  --br:#FFB81C; --br2:#FFC94D; --br3:#A86F00; --br4:#FFE7A3;
+  --amber:#FFB81C; --volt:#FFD84A; --arc:#7FD8FF;
+  --metal:linear-gradient(135deg,#D98E00 0%,#FFB81C 38%,#FFE07A 55%,#FFB81C 72%,#D98E00 100%);
+  /* escuros (fundo do logo) */
+  --k0:#060607; --k:#0B0B0D; --k2:#141518; --k3:#1C1E22; --k4:#2A2D33;
+  /* claros e aço */
+  --paper:#F1F2F4; --paper2:#F8F9FA; --w:#fff;
+  --steel:#B4BAC2; --steel2:#6E747C; --t:#1E2126; --t2:#565C66;
+  /* whatsapp */
+  --wa:#1FAE57; --wa2:#25D366;
+  /* layout */
+  --max:1240px; --pad:clamp(18px,4vw,48px); --sec:clamp(64px,8vw,112px); --hdrH:72px;
+  --r1:10px; --r2:16px; --r3:24px;
+  --sh:0 24px 60px -24px rgba(0,0,0,.65);
+  --glow:0 0 24px rgba(255,184,28,.55),0 0 60px rgba(255,184,28,.25);
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
